@@ -1,0 +1,32 @@
+RÉVISION PRO - petite application de révision (PWA)
+
+CONTENU
+- index.html            : l'application
+- manifest.webmanifest  : nom, icône et couleurs de l'application
+- sw.js                 : utilisation hors connexion
+- icon-192.png, icon-512.png : icônes
+
+FONCTIONS
+- Chaque PDF = un module. Chaque page = une partie.
+- Triple clic (3 touches rapides) sur un mot : la recherche s'ouvre avec la définition
+  (Wiktionnaire) et le résumé (Wikipédia), plus les boutons Wikipédia et Google.
+  Tu peux aussi taper un mot ou une expression dans la barre de recherche sous le PDF.
+- Les parties lues sont colorées (page et pastille). Le bouton ▶ marque la page lue.
+- Pour chaque partie lue : exercices variés (texte à trous, QCM, vrai/faux, remise en
+  ordre, rappel libre). Ils changent à chaque fois. Score >= 70 % = partie maîtrisée ⭐.
+- Fiches, bloc-notes, minuteur et compte à rebours d'examen.
+
+POUR L'INSTALLER SUR TÉLÉPHONE
+1. Mets les 5 fichiers dans le même dossier sur un hébergement HTTPS gratuit
+   (GitHub Pages, Netlify, Cloudflare Pages...).
+2. Ouvre le lien avec Chrome (Android) ou Safari (iPhone).
+3. Android : menu ⋮ > « Installer l'application ».
+   iPhone : bouton Partager > « Sur l'écran d'accueil ».
+4. Ouvre-la une première fois avec internet, ensuite elle marche aussi hors connexion
+   (la recherche Wikipédia/Google demande internet).
+
+NOTES
+- Tes PDF, fiches et notes restent sur ton téléphone.
+- Les exercices automatiques demandent un PDF avec du texte. Pour un PDF scanné (image),
+  tu auras des exercices de rappel.
+- Pour un fichier .apk : envoie le lien de ton site sur pwabuilder.com.
